@@ -2,9 +2,14 @@
   "meta": {
     "title": "Spartan OS 公开数据",
     "timezone": "Asia/Shanghai",
-    "updated_from": "2026-11-29T21:09:34+08:00",
-    "updated_to": "2026-11-29T21:13:17+08:00",
-    "disclaimer": "本页是个人整理的公开数据摘要，不是 Spartan OS 官方产品，不能替代使用者自己的判断，也不构成投资建议。页面/API 原样，未校正。",
+    "updated_from": "2026-11-30T22:49:26+08:00",
+    "updated_to": "2026-11-30T22:52:44+08:00",
+    "run_type": "makeup",
+    "is_makeup": true,
+    "run_label": "22:00 补跑",
+    "makeup_of": "2026-11-30 22:00 Asia/Shanghai",
+    "makeup_note": "补跑（2026-11-30 22:00 上海时间未触发轮次补跑）",
+    "disclaimer": "本页是个人整理的公开数据摘要，不是 Spartan OS 官方产品，不能替代使用者自己的判断，也不构成投资建议。页面/API 原样，未校正。数据仅供展示，不替代用户判断，也不构成投资建议。",
     "fallbacks": [
       {
         "item": "Ave.ai / ccwlsc kline_v2 小时线",
@@ -18,56 +23,66 @@
       },
       {
         "item": "Ave 页眉/AUDIT 税率与 Ave 牌价面板",
-        "reason": "Ave kline 接口 403，本轮未重新打开 Ave 页面",
-        "action": "税率沿用 13:32 成功快照，并标明沿用；RM 现价改用本轮链上储备价与 GeckoTerminal，不沿用下午 Ave 价格。"
+        "reason": "Ave.ai 页面本轮 HTTP 404，kline 接口 HTTP 403，未能重抓页眉/AUDIT 税率",
+        "action": "税率沿用 2026-11-29 13:32 上海时间成功快照并标明沿用；RM 现价改用本轮链上储备价与 GeckoTerminal，不沿用旧 Ave 价格。"
+      },
+      {
+        "item": "RM/USDT 池 LP 持有人数",
+        "reason": "本轮重抓了池储备，但未重抓 LP token 持有人数",
+        "action": "沿用上次成功值 2，并在 top10_pools.items[0].lp_holders_status 标明",
+        "last_successful": "2（此前轮次已获取）"
       }
     ]
   },
   "rm_price": {
-    "onchain_implied_usdt_per_rm": 27.750670574590572,
-    "onchain_at": "2026-11-29T21:09:42+08:00",
+    "onchain_implied_usdt_per_rm": 27.761048854235995,
+    "onchain_at": "2026-11-30T22:49:26+08:00",
     "onchain_source": "https://rpc.anubispace.org getReserves 交易对 0x8CBaBF4E076baAad295fD32b3249E7F9D812B9c5",
-    "geckoterminal_usdt_per_rm": 27.7503597994,
-    "geckoterminal_usd_per_rm": 27.4663403624265,
-    "geckoterminal_usdt_usd": 0.992743782772462,
-    "geckoterminal_at": "2026-11-29T21:09:35+08:00",
-    "geckoterminal_source": "https://api.geckoterminal.com/api/v2/networks/anubis/pools/0x8cbabf4e076baaad295fd32b3249e7f9d812b9c5?include=base_token,quote_token,dex"
+    "geckoterminal_usdt_per_rm": 27.7596748628,
+    "geckoterminal_usd_per_rm": 27.6489720314545,
+    "geckoterminal_usdt_usd": 0.998993663851882,
+    "geckoterminal_at": "2026-11-30T22:49:28+08:00",
+    "geckoterminal_source": "https://api.geckoterminal.com/api/v2/networks/anubis/pools/0x8cbabf4e076baaad295fd32b3249e7f9d812b9c5?include=base_token,quote_token,dex",
+    "change_24h_pct_derived": -0.5636,
+    "change_24h_basis": "2026-11-29 22:00:00 收盘 27.833700009756498 → 2026-11-30 22:00:00 收盘 27.676824220132296，公式 (C今-C对照)/C对照",
+    "change_7d_pct_derived": 0.5251,
+    "change_7d_basis": "2026-11-23 22:00:00 收盘 27.532255538677 → 2026-11-30 22:00:00 收盘 27.676824220132296，公式 (C今-C对照)/C对照"
   },
   "tvl": {
     "explorer": {
       "value": null,
       "status": "未获取到",
       "source": "https://browser.anubispace.org/api/v2/stats",
-      "observed_at": "2026-11-29T21:09:34+08:00",
+      "observed_at": "2026-11-30T22:49:27+08:00",
       "reason": "API 字段 tvl=null"
     },
     "defillama_chain_anubis": {
-      "value_usd": 407716670,
-      "prior_day_usd": 408735202,
-      "as_of": "2026-11-29T08:00:00+08:00",
+      "value_usd": 410741266,
+      "prior_day_usd": 405884333,
+      "as_of": "2026-11-30T08:00:00+08:00",
       "kind": "日切快照",
       "source": "https://api.llama.fi/v2/historicalChainTvl/Anubis",
-      "fetched_at": "2026-11-29T21:09:34+08:00",
-      "v2_chains_tvl": 407716669.65053254,
+      "fetched_at": "2026-11-30T22:49:27+08:00",
+      "v2_chains_tvl": 410741265.9717927,
       "v2_chains_source": "https://api.llama.fi/v2/chains",
-      "v2_chains_fetched_at": "2026-11-29T21:09:34+08:00"
+      "v2_chains_fetched_at": "2026-11-30T22:49:27+08:00"
     },
     "rocketswap_v2": {
-      "value_usd": 406757359.9603,
+      "value_usd": 409605936.54868,
       "source": "https://api.llama.fi/protocol/rocketswap-anubis-v2",
-      "fetched_at": "2026-11-29T21:09:35+08:00",
+      "fetched_at": "2026-11-30T22:49:28+08:00",
       "name": "RocketSwap Anubis V2",
       "symbol_tvl": {
-        "Anubis": 406757359.9603
+        "Anubis": 409605936.54868
       }
     },
     "rocketswap_v3": {
-      "value_usd": 904916.51798,
+      "value_usd": 1080955.42936,
       "source": "https://api.llama.fi/protocol/rocketswap-anubis-v3",
-      "fetched_at": "2026-11-29T21:09:35+08:00",
+      "fetched_at": "2026-11-30T22:49:28+08:00",
       "name": "Rocketswap Anubis V3",
       "symbol_tvl": {
-        "Anubis": 904916.51798
+        "Anubis": 1080955.42936
       }
     },
     "other_protocols_usd": {
@@ -77,25 +92,37 @@
     "phalanx_printed_tvl_usd": {
       "value": 319001132,
       "as_of": "2026-11-09",
-      "note": "不要当成 11-29 实时"
+      "note": "资料库印刷数字，截止日期 2026-11-09，不要当成 11-30 实时。"
+    },
+    "spartan_dashboard_daily": {
+      "value_usd": 272658365.8142852,
+      "price_usd": 27.760901,
+      "as_of_date": "2026-11-30",
+      "kind": "官方仪表盘日序列最后一点，与资料库印刷数字、DefiLlama 数字并列，未调和",
+      "source": "https://api.spartanar.io/api/metrics/dashboard?days=15",
+      "fetched_at": "2026-11-30T22:49:28+08:00",
+      "staked_pct": 56.41364906950108,
+      "pol_usd": 74395951.17783771,
+      "treasury_mvt_usd": 74395951.17783771,
+      "treasury_rfv_usd": 14090684.167304756
     }
   },
   "bridge": {
     "source": "https://api.llama.fi/overview/bridges/Anubis",
-    "fetched_at": "2026-11-29T21:09:35+08:00",
-    "total24h_usd": 5032334,
-    "total_last_full_day_usd": 5032334,
-    "total48hto24h_usd": 5076498,
-    "total7d_usd": 33936539,
-    "total30d_usd": 158592645,
-    "change_1d_pct_aggregate": -0.87,
-    "change_7d_pct": 5.37,
+    "fetched_at": "2026-11-30T22:49:28+08:00",
+    "total24h_usd": 4320996,
+    "total_last_full_day_usd": 4320996,
+    "total48hto24h_usd": 5032334,
+    "total7d_usd": 34256316,
+    "total30d_usd": 156349321,
+    "change_1d_pct_aggregate": -14.14,
+    "change_7d_pct": 7.99,
     "protocol_anubis_bridge": {
       "name": "Anubis Bridge",
-      "total24h_usd": 4846882,
-      "total7d_usd": 33936539,
-      "total30d_usd": 158592645,
-      "change_1d_pct": -4.52
+      "total24h_usd": 5320591,
+      "total7d_usd": 34256316,
+      "total30d_usd": 156349321,
+      "change_1d_pct": 5.73
     },
     "note": "汇总口径与协议「Anubis Bridge」口径可能不一致，原样并列，未调和。"
   },
@@ -103,7 +130,42 @@
     "current_tier": {
       "value": null,
       "status": "未获取到",
-      "reason": "各站仍无「当前档位」实时标签。本轮未编造活档。"
+      "reason": "Ave.ai（404）、Phalanx、浏览器、spoton.io（仅跳转域名出售/落地页）、官方 dApp Charge Pool 页面（https://spartanar.org/charge-pool，脚本渲染，HTML 中无「Current Protection Fee」数字）均未出现官方「当前档位」实时标签。本轮未编造活档。",
+      "tried": [
+        {
+          "url": "https://ave.ai/token/0x2e045E1380f5F5b6E7550328910A7377c9FcE59D-anubis",
+          "result": "HTTP 404",
+          "at": null
+        },
+        {
+          "url": "https://spartanphalanx.app/#o2",
+          "result": "仅机制说明，无当前档位标签"
+        },
+        {
+          "url": "https://browser.anubispace.org",
+          "result": "无当前税档标签"
+        },
+        {
+          "url": "https://spartanar.org/charge-pool",
+          "result": "页面可打开，但为前端渲染，静态 HTML 未包含保护费数字"
+        },
+        {
+          "url": "https://rpc.anubispace.org",
+          "result": "已读取 RM 只读方法，见 onchain_rm_view，不当作官方活档"
+        },
+        {
+          "url": "https://spoton.io/",
+          "result": "跳转 /lander，无税档数字"
+        },
+        {
+          "url": "https://spoton.io/o2",
+          "result": "跳转 /lander，无税档数字"
+        },
+        {
+          "url": "https://spoton.io/83946",
+          "result": "跳转 /lander，无税档数字"
+        }
+      ]
     },
     "ave_header_tax": {
       "buy_pct": 0.3,
@@ -140,7 +202,43 @@
         }
       ],
       "trigger": "相对 3 小时均价跌超 5% 则分档上调",
-      "reassess_hours": 3
+      "reassess_hours": 3,
+      "kind": "mechanism",
+      "not_live_tier": true,
+      "observed_at": "2026-11-30T22:49:28+08:00",
+      "source_document": "Promoter deck, 26 October 2026, slide 13; Leader document, September 2026, Part V",
+      "quote": "Buying is free. Selling starts at 5%. If the price falls more than 5% against its three-hour average, the tax climbs in bands."
+    },
+    "onchain_rm_view": {
+      "kind": "onchain_view",
+      "not_official_current_tier": true,
+      "source": "https://rpc.anubispace.org eth_call",
+      "token": "0x2e045E1380f5F5b6E7550328910A7377c9FcE59D",
+      "observed_at": "2026-11-30T22:50:36+08:00",
+      "buyFeeRatio": {
+        "selector": "0xbffad1ad",
+        "raw": 0,
+        "div_PRECISION_pct": 0.0
+      },
+      "feeRatio": {
+        "selector": "0x41744dd4",
+        "raw": 34000,
+        "div_PRECISION_pct": 0.34
+      },
+      "PRECISION": {
+        "selector": "0xaaf5eb68",
+        "raw": 100000
+      },
+      "sellFeeRatio": {
+        "selector": "0x9a44bc63",
+        "status": "调用回滚",
+        "error": {
+          "code": 3,
+          "message": "execution reverted: 0x",
+          "data": "0x"
+        }
+      },
+      "note": "官方 dApp 前端把 feeRatio() 读入 sellFeeRatio 状态。本轮读取 feeRatio raw=34000、PRECISION=100000，相除为 34%。Charge Pool 页「Current Protection Fee」标签未能从静态 HTML 读到数字，因此不把该链上比值标为官方当前税档或活档。"
     }
   },
   "pool_depth": {
@@ -154,8 +252,8 @@
         "symbol": "USDT",
         "address": "0xDfb6a28BC6DC51fed17c27C880F2c66cDd040A3e",
         "decimals": 6,
-        "amount": 37392237.774913,
-        "exchange_rate": "1.43"
+        "amount": 37408946.824735,
+        "exchange_rate": "1.89"
       },
       {
         "symbol": "DAI",
@@ -168,20 +266,23 @@
         "symbol": "RM",
         "address": "0x2e045E1380f5F5b6E7550328910A7377c9FcE59D",
         "decimals": 9,
-        "amount": 1347170.836481751,
+        "amount": 1347728.968196719,
         "exchange_rate": null
       }
     ],
-    "fetched_at": "2026-11-29T21:13:14+08:00",
+    "fetched_at": "2026-11-30T22:52:41+08:00",
     "source": "https://browser.anubispace.org/api/v2/addresses/0x8CBaBF4E076baAad295fD32b3249E7F9D812B9c5/token-balances",
-    "implied_tvl_usd_usdt_peg1": 74784475.549826,
-    "implied_price_usdt_per_rm": 27.756121764457095,
-    "usd_note": "USDT 按数量视为 $1 锚定价，不乘浏览器 USDT 报价。"
+    "implied_tvl_usd_usdt_peg1": 74817893.64947,
+    "implied_price_usdt_per_rm": 27.757025119663872,
+    "usd_note": "USDT 按数量视为 $1 锚定价，不乘浏览器 USDT 报价。",
+    "geckoterminal_reserve_usd": 74289915.7434,
+    "geckoterminal_volume_24h_usd": 2513573.08197617,
+    "geckoterminal_at": "2026-11-30T22:49:28+08:00"
   },
   "whales": {
-    "holders_count": 688851,
-    "total_supply_rm": "17282557.739925925",
-    "top50_observed_at": "2026-11-29T21:10:39+08:00",
+    "holders_count": 691092,
+    "total_supply_rm": "17417382.325533852",
+    "top50_observed_at": "2026-11-30T22:50:36+08:00",
     "top10": [
       {
         "rank": 1,
@@ -197,10 +298,10 @@
             "address": "0x73875cFeD67C7A5740770768FA310088fb733736"
           }
         ],
-        "rm": "9790344.180883538",
-        "share_pct": 56.648699,
-        "change_rm": "3246.767196177",
-        "change_status": "较 17:07 快照",
+        "rm": "9852967.669890929",
+        "share_pct": 56.569739,
+        "change_rm": "7360.232677758",
+        "change_status": "较 14:07 上海时间快照",
         "explorer": "https://browser.anubispace.org/address/0xC63ec5fC5837cd93A08B040d7072772396E2DDdD"
       },
       {
@@ -217,10 +318,10 @@
             "address": "0x43FF7017A900E11D5680A57F4A1BF5Ffca737e1f"
           }
         ],
-        "rm": "2046941.740754841",
-        "share_pct": 11.843975,
-        "change_rm": "-89.108379312",
-        "change_status": "较 17:07 快照",
+        "rm": "2080798.762821696",
+        "share_pct": 11.946679,
+        "change_rm": "-812.12441053",
+        "change_status": "较 14:07 上海时间快照",
         "explorer": "https://browser.anubispace.org/address/0x7Dde640342b5A871a777AD726E74505D712D73f4"
       },
       {
@@ -237,10 +338,10 @@
             "address": "0x1dFd8084Cc20B3Bb06A8853800A6F9b556bD66Cc"
           }
         ],
-        "rm": "1470149.365498939",
-        "share_pct": 8.50655,
-        "change_rm": "632.826031658",
-        "change_status": "较 17:07 快照",
+        "rm": "1442775.688488822",
+        "share_pct": 8.283539,
+        "change_rm": "-16532.342717587",
+        "change_status": "较 14:07 上海时间快照",
         "explorer": "https://browser.anubispace.org/address/0x52eAF5237522cd96cDa342C640571c34A7aA3740"
       },
       {
@@ -252,10 +353,10 @@
         "is_verified": false,
         "proxy_type": null,
         "implementations": [],
-        "rm": "1347215.410717376",
-        "share_pct": 7.795232,
-        "change_rm": "76.95980791",
-        "change_status": "较 17:07 快照",
+        "rm": "1347654.58122477",
+        "share_pct": 7.737412,
+        "change_rm": "430.848651186",
+        "change_status": "较 14:07 上海时间快照",
         "explorer": "https://browser.anubispace.org/address/0x8CBaBF4E076baAad295fD32b3249E7F9D812B9c5"
       },
       {
@@ -272,10 +373,10 @@
             "address": "0x4a8440A089cD7B6407103bA012c69D1D78d235a7"
           }
         ],
-        "rm": "1155963.119049201",
-        "share_pct": 6.688611,
-        "change_rm": "-3775.549049406",
-        "change_status": "较 17:07 快照",
+        "rm": "1183969.123659266",
+        "share_pct": 6.79763,
+        "change_rm": "17793.773149636",
+        "change_status": "较 14:07 上海时间快照",
         "explorer": "https://browser.anubispace.org/address/0xf9A76fF9AAcA29deA56B57c21de0C0E31f36C4Cd"
       },
       {
@@ -293,9 +394,9 @@
           }
         ],
         "rm": "312093.213671405",
-        "share_pct": 1.805828,
+        "share_pct": 1.791849,
         "change_rm": "0",
-        "change_status": "较 17:07 快照无变化",
+        "change_status": "较 14:07 上海时间快照无变化",
         "explorer": "https://browser.anubispace.org/address/0xB2a6a2f339d6bEA5B61f52471b171FAf64582b79"
       },
       {
@@ -312,10 +413,10 @@
             "address": "0x48C1B40f6e26DF93A04418086c2dDF70e2cE6B90"
           }
         ],
-        "rm": "190765.602713549",
-        "share_pct": 1.103804,
-        "change_rm": "-1452.641928367",
-        "change_status": "较 17:07 快照",
+        "rm": "197247.192171635",
+        "share_pct": 1.132473,
+        "change_rm": "-5514.901596623",
+        "change_status": "较 14:07 上海时间快照",
         "explorer": "https://browser.anubispace.org/address/0x99F715628b35E5b4FECEB26420543e3E704ad98b"
       },
       {
@@ -327,34 +428,14 @@
         "is_verified": false,
         "proxy_type": null,
         "implementations": [],
-        "rm": "168758.518857243",
-        "share_pct": 0.976467,
+        "rm": "175002.967329685",
+        "share_pct": 1.00476,
         "change_rm": "0",
-        "change_status": "较 17:07 快照无变化",
+        "change_status": "较 14:07 上海时间快照无变化",
         "explorer": "https://browser.anubispace.org/address/0x0c52A0ac4c59b5144DB1E92755137138995d53Fd"
       },
       {
         "rank": 9,
-        "address": "0x726CD25cd37fCD2D0dcf9Fa56059CCb542f80197",
-        "is_contract": true,
-        "kind": "合约",
-        "name": null,
-        "is_verified": false,
-        "proxy_type": "eip1967",
-        "implementations": [
-          {
-            "name": null,
-            "address": "0x48C1B40f6e26DF93A04418086c2dDF70e2cE6B90"
-          }
-        ],
-        "rm": "71419.99076231",
-        "share_pct": 0.413249,
-        "change_rm": "-477.532643396",
-        "change_status": "较 17:07 快照",
-        "explorer": "https://browser.anubispace.org/address/0x726CD25cd37fCD2D0dcf9Fa56059CCb542f80197"
-      },
-      {
-        "rank": 10,
         "address": "0xD17a46FfCC08E430874a059626e15fe4D02e15bb",
         "is_contract": true,
         "kind": "合约",
@@ -367,30 +448,50 @@
             "address": "0xDbB47e1C6772602C259b5538C9f0419332b282A1"
           }
         ],
-        "rm": "67099.597596427",
-        "share_pct": 0.38825,
-        "change_rm": "4217.26077285",
-        "change_status": "较 17:07 快照",
+        "rm": "78352.696404764",
+        "share_pct": 0.449853,
+        "change_rm": "4974.507823846",
+        "change_status": "较 14:07 上海时间快照",
         "explorer": "https://browser.anubispace.org/address/0xD17a46FfCC08E430874a059626e15fe4D02e15bb"
+      },
+      {
+        "rank": 10,
+        "address": "0x726CD25cd37fCD2D0dcf9Fa56059CCb542f80197",
+        "is_contract": true,
+        "kind": "合约",
+        "name": null,
+        "is_verified": false,
+        "proxy_type": "eip1967",
+        "implementations": [
+          {
+            "name": null,
+            "address": "0x48C1B40f6e26DF93A04418086c2dDF70e2cE6B90"
+          }
+        ],
+        "rm": "72776.648115324",
+        "share_pct": 0.417839,
+        "change_rm": "-2231.724268098",
+        "change_status": "较 14:07 上海时间快照",
+        "explorer": "https://browser.anubispace.org/address/0x726CD25cd37fCD2D0dcf9Fa56059CCb542f80197"
       }
     ],
     "largest_in_latest_50": {
-      "rm": 22.286987644,
-      "tx": "0xb5c42045af1712cc9d75cf76800c1e6c07a69270da2fbba5d64489cc8f7f20ec",
-      "from": "0xE691522f79Cf30C82DAbDadebE04F2348690f351",
-      "to": "0xf9A76fF9AAcA29deA56B57c21de0C0E31f36C4Cd",
-      "timestamp": "2026-11-29T21:10:33+08:00"
+      "rm": 16.168221301,
+      "tx": "0x97c12273689091240978b4bad6895476d59c18f53af99ae869d4eecd893d4e3b",
+      "from": "0xf9A76fF9AAcA29deA56B57c21de0C0E31f36C4Cd",
+      "to": "0x52966E051630DD6398407E72FfD0A28CA3Fd6b57",
+      "timestamp": "2026-11-30T22:50:34+08:00"
     },
-    "transfers_observed_at": "2026-11-29T21:10:40+08:00"
+    "transfers_observed_at": "2026-11-30T22:50:37+08:00"
   },
   "official_dashboard_last": {
-    "date": "2026-11-29",
-    "priceUsd": 27.750822,
-    "rfvUsd": 14087858.915383752,
-    "mvtUsd": 74355375.17117642,
-    "polUsd": 74355375.17117642,
-    "tvlUsd": 270956736.8443287,
-    "stakingPct": 56.51443152472386
+    "date": "2026-11-30",
+    "priceUsd": 27.760901,
+    "rfvUsd": 14090684.167304756,
+    "mvtUsd": 74395951.17783771,
+    "polUsd": 74395951.17783771,
+    "tvlUsd": 272658365.8142852,
+    "stakingPct": 56.41364906950108
   },
-  "official_dashboard_fetched_at": "2026-11-29T21:09:36+08:00"
+  "official_dashboard_fetched_at": "2026-11-30T22:49:28+08:00"
 }
