@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Spartan OS 公开数据（14:00 例行抓取）</title>
+  <title>Spartan OS 公开数据（22:00 例行抓取）</title>
   <style>
     :root { --bg:#0b1020; --bg2:#121a30; --card:#161e36; --line:#2a3558; --text:#e8edf8; --muted:#9aa6c4; --accent:#e8b84a; }
     * { box-sizing:border-box; }
@@ -31,8 +31,8 @@
 <body>
   <header>
     <h1>Spartan OS 公开数据</h1>
-    <div class="badge">14:00 例行抓取</div>
-    <div class="sub">14:00 例行抓取。抓取窗口 2026-12-05 14:23:20 上海时间 至 2026-12-05 14:24:10 上海时间（Asia/Shanghai）</div>
+    <div class="badge">22:00 例行抓取</div>
+    <div class="sub">22:00 例行抓取。抓取窗口 2026-12-05 21:53:32 上海时间 至 2026-12-05 21:55:09 上海时间（Asia/Shanghai）</div>
     <p class="disclaimer">本页是个人整理的公开数据摘要，不是 Spartan OS 官方产品，不能替代使用者自己的判断，也不构成投资建议。页面/API 原样，未校正。数据仅供展示，不替代用户判断，也不构成投资建议。</p>
   </header>
   <main>
@@ -40,29 +40,29 @@
       <section class="card">
         <div class="label">RM 价格</div>
         <div class="hint">链上主池隐含价（USDT / RM）</div>
-        <div class="value">27.79948374</div>
-        <div class="note">来源：rpc.anubispace.org getReserves，主池 0x8CBa…B9c5 ｜ 2026-12-05 14:23:30 上海时间<br>
+        <div class="value">27.79346484</div>
+        <div class="note">来源：rpc.anubispace.org getReserves，主池 0x8CBa…B9c5 ｜ 2026-12-05 21:53:43 上海时间<br>
         公式：USDT 储备 ÷ RM 储备。<br>
-        GeckoTerminal 对照：27.79943051 USDT/RM，27.63384253 USD/RM（USDT 锚定价 0.991062）｜ 2026-12-05 14:23:21 上海时间<br>
-        官方 dashboard 当日点：27.790666（日期 2026-12-05，接口抓取 2026-12-05 14:23:21 上海时间，是日序列点，不是链上即时价）。<br>
-        小时线收盘对收盘（GeckoTerminal USDT）：24h +0.0022% ｜ 7d +0.1562%。Ave.ai 本轮未重抓。</div>
+        GeckoTerminal 对照：27.79337406 USDT/RM，27.65310278 USD/RM（USDT 锚定价 0.997946）｜ 2026-12-05 21:53:32 上海时间<br>
+        官方 dashboard 当日点：27.790666（日期 2026-12-05，接口抓取 2026-12-05 21:53:33 上海时间，是日序列点，不是链上即时价）。<br>
+        小时线收盘对收盘（GeckoTerminal USDT）：24h -1.0754% ｜ 7d +0.1712%。Ave.ai 本轮未重抓。</div>
       </section>
       <section class="card">
         <div class="label">TVL</div>
         <div class="hint">锁仓金额，多口径并列，未调和</div>
-        <div class="value">$419,455,004</div>
-        <div class="note">DefiLlama 链 TVL 日切 2026-12-05 08:00:00 上海时间，较前日 +0.5867%。来源 api.llama.fi/v2/historicalChainTvl/Anubis，抓取 2026-12-05 14:23:20 上海时间。<br>
+        <div class="value">$421,206,051</div>
+        <div class="note">DefiLlama 链 TVL 日切 2026-12-05 08:00:00 上海时间，较前日 +1.0066%。来源 api.llama.fi/v2/historicalChainTvl/Anubis，抓取 2026-12-05 21:53:32 上海时间。<br>
         浏览器 TVL：未获取到（API 字段 tvl=null）。<br>
-        官方 dashboard 当日 tvlUsd：$280,840,588（日期 2026-12-05，抓取 2026-12-05 14:23:21 上海时间）。<br>
-        Phalanx 印刷 TVL：$319,001,132（仪表盘日期 2026-11-09，不是本轮实时；资料库印刷数字，截止日期 2026-11-09，不要当成 12-05 14:00 实时。）。</div>
+        官方 dashboard 当日 tvlUsd：$280,840,588（日期 2026-12-05，抓取 2026-12-05 21:53:33 上海时间）。<br>
+        Phalanx 印刷 TVL：$319,001,132（仪表盘日期 2026-11-09，不是本轮实时；资料库印刷数字，截止日期 2026-11-09，不要当成 12-05 22:00 实时。）。</div>
       </section>
       <section class="card">
         <div class="label">桥流量</div>
         <div class="hint">DefiLlama 汇总口径</div>
         <div class="value">$4,651,989</div>
         <div class="note">24h $4,651,989 ｜ 7d $34,143,859 ｜ 30d $152,646,172 ｜ 1日变化 -3.0200%.<br>
-        协议「Anubis Bridge」24h：$4,812,906，1日变化 +0.3400%。两口径可能不一致，未调和。<br>
-        来源 https://api.llama.fi/overview/bridges/Anubis ｜ 2026-12-05 14:23:21 上海时间。</div>
+        协议「Anubis Bridge」24h：$5,238,714，1日变化 +9.2200%。两口径可能不一致，未调和。<br>
+        来源 https://api.llama.fi/overview/bridges/Anubis ｜ 2026-12-05 21:53:32 上海时间。</div>
       </section>
       <section class="card">
         <div class="label">O2 税档</div>
@@ -71,38 +71,38 @@
         <div class="note">Ave.ai（404）、Phalanx、浏览器、spoton.io（仅跳转域名出售/落地页）、官方 dApp Charge Pool 页面（https://spartanar.org/charge-pool，脚本渲染，HTML 中无「Current Protection Fee」数字）均未出现官方「当前档位」实时标签。本轮未编造活档。<br>
         沿用的 Ave 页眉税（2026-11-29 13:32 快照，本轮 Ave.ai 页面 HTTP 404、kline 接口 HTTP 403，未能重抓；沿用 2026-11-29 13:32 上海时间成功快照。）：买入 0.3% ／ 卖出 5.3% 。AUDIT：买 % ／ 卖 5%，两处不一致，原样列出。<br>
         链上只读方法（不是官方活档）：buyFeeRatio=0%，feeRatio raw=35000 / PRECISION=100000，相除为 35%。<br>
-        Phalanx 机制说明（不是今日活档）：买税 0%，卖出从 5% 起，相对 3 小时均价跌超 5% 则分档上调，每 3 小时重估。来源 spartanphalanx.app/#o2，观察 2026-12-05 14:23:21 上海时间。</div>
+        Phalanx 机制说明（不是今日活档）：买税 0%，卖出从 5% 起，相对 3 小时均价跌超 5% 则分档上调，每 3 小时重估。来源 spartanphalanx.app/#o2，观察 2026-12-05 21:53:33 上海时间。</div>
       </section>
       <section class="card">
         <div class="label">流动性池深度</div>
         <div class="hint">官方主池 RM / USDT</div>
-        <div class="value">$75,010,784</div>
-        <div class="note">链上储备：1349131.597566955956 RM ＋ 37505392.230457 USDT。USDT 按 $1 锚定价两侧合计（不乘浏览器 USDT 报价）。<br>
-        来源浏览器 token-balances，2026-12-05 14:23:48 上海时间。<br>
-        GeckoTerminal 池 TVL $74,326,866，24h 量 $3,603,237 ｜ 2026-12-05 14:23:21 上海时间。<br>
+        <div class="value">$75,014,425</div>
+        <div class="note">链上储备：1349503.124241984915 RM ＋ 37507212.71555 USDT。USDT 按 $1 锚定价两侧合计（不乘浏览器 USDT 报价）。<br>
+        来源浏览器 token-balances，2026-12-05 21:54:12 上海时间。<br>
+        GeckoTerminal 池 TVL $74,860,489，24h 量 $2,964,883 ｜ 2026-12-05 21:53:32 上海时间。<br>
         池地址 <span class="mono">0x8CBaBF4E076baAad295fD32b3249E7F9D812B9c5</span></div>
       </section>
       <section class="card">
         <div class="label">大户动向</div>
         <div class="hint">RM 持仓与最近转账</div>
-        <div class="value">持有人 701,424</div>
-        <div class="note">总供应量 18096796.532240808 RM。来源浏览器 holders ｜ 2026-12-05 14:24:00 上海时间。<br>
-        最近 50 笔转账中最大一笔：10 RM，时间 2026-12-05 14:23:45 上海时间。Ave 成交带本轮未获取到。<br>
-        转账来源浏览器 transfers ｜ 2026-12-05 14:24:02 上海时间。</div>
+        <div class="value">持有人 702,092</div>
+        <div class="note">总供应量 18107266.279362947 RM。来源浏览器 holders ｜ 2026-12-05 21:54:24 上海时间。<br>
+        最近 50 笔转账中最大一笔：30.498844039 RM，时间 2026-12-05 21:54:16 上海时间。Ave 成交带本轮未获取到。<br>
+        转账来源浏览器 transfers ｜ 2026-12-05 21:54:25 上海时间。</div>
       </section>
     </div>
     <section class="card wide section-gap">
       <h2>RM 前十五持仓</h2>
-      <div class="hint">前若干名多为协议/合约地址。变化对照 2026-12-04 22:00 上海时间快照（上一轮例行抓取）。</div>
+      <div class="hint">前若干名多为协议/合约地址。变化对照 2026-12-05 14:00 上海时间快照（上一轮例行抓取）。</div>
       <div style="overflow-x:auto">
       <table>
         <thead><tr><th class="num">#</th><th>类型</th><th>地址</th><th class="num">持仓 RM</th><th class="num">占比</th><th>持仓变化</th></tr></thead>
         <tbody>
-        <tr><td class='num'>1</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xC63ec5fC5837cd93A08B040d7072772396E2DDdD' target='_blank' rel='noopener'>0xC63ec5fC5837cd93A08B040d7072772396E2DDdD</a></td><td class='num'>10130273.502838323</td><td class='num'>55.9783%</td><td>较 2026-12-04 22:00 快照 50375.447841156 RM</td></tr><tr><td class='num'>2</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x7Dde640342b5A871a777AD726E74505D712D73f4' target='_blank' rel='noopener'>0x7Dde640342b5A871a777AD726E74505D712D73f4</a></td><td class='num'>2254709.757356996</td><td class='num'>12.4592%</td><td>较 2026-12-04 22:00 快照 36200.230254631 RM</td></tr><tr><td class='num'>3</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x52eAF5237522cd96cDa342C640571c34A7aA3740' target='_blank' rel='noopener'>0x52eAF5237522cd96cDa342C640571c34A7aA3740</a></td><td class='num'>1424175.201979805</td><td class='num'>7.8698%</td><td>较 2026-12-04 22:00 快照 5031.84044097 RM</td></tr><tr><td class='num'>4</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x8CBaBF4E076baAad295fD32b3249E7F9D812B9c5' target='_blank' rel='noopener'>0x8CBaBF4E076baAad295fD32b3249E7F9D812B9c5</a></td><td class='num'>1349120.137924686</td><td class='num'>7.4550%</td><td>较 2026-12-04 22:00 快照 3587.732318205 RM</td></tr><tr><td class='num'>5</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xf9A76fF9AAcA29deA56B57c21de0C0E31f36C4Cd' target='_blank' rel='noopener'>0xf9A76fF9AAcA29deA56B57c21de0C0E31f36C4Cd</a></td><td class='num'>1314635.189761923</td><td class='num'>7.2645%</td><td>较 2026-12-04 22:00 快照 24971.7983388 RM</td></tr><tr><td class='num'>6</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xB2a6a2f339d6bEA5B61f52471b171FAf64582b79' target='_blank' rel='noopener'>0xB2a6a2f339d6bEA5B61f52471b171FAf64582b79</a></td><td class='num'>312093.213671405</td><td class='num'>1.7246%</td><td>较 2026-12-04 22:00 快照无变化</td></tr><tr><td class='num'>7</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x99F715628b35E5b4FECEB26420543e3E704ad98b' target='_blank' rel='noopener'>0x99F715628b35E5b4FECEB26420543e3E704ad98b</a></td><td class='num'>238721.57055003</td><td class='num'>1.3191%</td><td>较 2026-12-04 22:00 快照 10981.235997536 RM</td></tr><tr><td class='num'>8</td><td>普通地址</td><td class='mono'><a href='https://browser.anubispace.org/address/0x0c52A0ac4c59b5144DB1E92755137138995d53Fd' target='_blank' rel='noopener'>0x0c52A0ac4c59b5144DB1E92755137138995d53Fd</a></td><td class='num'>208758.171763402</td><td class='num'>1.1536%</td><td>较 2026-12-04 22:00 快照 7546.864771696 RM</td></tr><tr><td class='num'>9</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xD17a46FfCC08E430874a059626e15fe4D02e15bb' target='_blank' rel='noopener'>0xD17a46FfCC08E430874a059626e15fe4D02e15bb</a></td><td class='num'>113372.52332521</td><td class='num'>0.6265%</td><td>较 2026-12-04 22:00 快照 10526.938371868 RM</td></tr><tr><td class='num'>10</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x726CD25cd37fCD2D0dcf9Fa56059CCb542f80197' target='_blank' rel='noopener'>0x726CD25cd37fCD2D0dcf9Fa56059CCb542f80197</a></td><td class='num'>80263.608930616</td><td class='num'>0.4435%</td><td>较 2026-12-04 22:00 快照 2489.906792925 RM</td></tr><tr><td class='num'>11</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xabFe1C8b66D64Bc96645b5811aD1d2636b4473E7' target='_blank' rel='noopener'>0xabFe1C8b66D64Bc96645b5811aD1d2636b4473E7</a></td><td class='num'>11265.807495681</td><td class='num'>0.0623%</td><td>较 2026-12-04 22:00 快照 230.034424616 RM</td></tr><tr><td class='num'>12</td><td>普通地址</td><td class='mono'><a href='https://browser.anubispace.org/address/0x497fAa62aa7fe797BF7bcCa54dc364e1105EA679' target='_blank' rel='noopener'>0x497fAa62aa7fe797BF7bcCa54dc364e1105EA679</a></td><td class='num'>8320</td><td class='num'>0.0460%</td><td>较 2026-12-04 22:00 快照无变化</td></tr><tr><td class='num'>13</td><td>普通地址</td><td class='mono'><a href='https://browser.anubispace.org/address/0x93593e8Aa06f9D6154daB2Df293AE9E78067068C' target='_blank' rel='noopener'>0x93593e8Aa06f9D6154daB2Df293AE9E78067068C</a></td><td class='num'>7200</td><td class='num'>0.0398%</td><td>较 2026-12-04 22:00 快照无变化</td></tr><tr><td class='num'>14</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x84BAfF07E17E8d8563585beE533A92a193E1AfC5' target='_blank' rel='noopener'>0x84BAfF07E17E8d8563585beE533A92a193E1AfC5</a></td><td class='num'>6705.534886859</td><td class='num'>0.0371%</td><td>较 2026-12-04 22:00 快照 467.64328172 RM</td></tr><tr><td class='num'>15</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x41Cf51d62fe08D1Df227c6E5a741025c46906fd7' target='_blank' rel='noopener'>0x41Cf51d62fe08D1Df227c6E5a741025c46906fd7</a></td><td class='num'>6025.161522216</td><td class='num'>0.0333%</td><td>较 2026-12-04 22:00 快照无变化</td></tr>
+        <tr><td class='num'>1</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xC63ec5fC5837cd93A08B040d7072772396E2DDdD' target='_blank' rel='noopener'>0xC63ec5fC5837cd93A08B040d7072772396E2DDdD</a></td><td class='num'>10132207.217251761</td><td class='num'>55.9566%</td><td>较 2026-12-05 14:00 快照 1933.714413438 RM</td></tr><tr><td class='num'>2</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x7Dde640342b5A871a777AD726E74505D712D73f4' target='_blank' rel='noopener'>0x7Dde640342b5A871a777AD726E74505D712D73f4</a></td><td class='num'>2254346.057350978</td><td class='num'>12.4500%</td><td>较 2026-12-05 14:00 快照 -363.700006018 RM</td></tr><tr><td class='num'>3</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x52eAF5237522cd96cDa342C640571c34A7aA3740' target='_blank' rel='noopener'>0x52eAF5237522cd96cDa342C640571c34A7aA3740</a></td><td class='num'>1412803.815079731</td><td class='num'>7.8024%</td><td>较 2026-12-05 14:00 快照 -11371.386900074 RM</td></tr><tr><td class='num'>4</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x8CBaBF4E076baAad295fD32b3249E7F9D812B9c5' target='_blank' rel='noopener'>0x8CBaBF4E076baAad295fD32b3249E7F9D812B9c5</a></td><td class='num'>1349540.064656286</td><td class='num'>7.4530%</td><td>较 2026-12-05 14:00 快照 419.9267316 RM</td></tr><tr><td class='num'>5</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xf9A76fF9AAcA29deA56B57c21de0C0E31f36C4Cd' target='_blank' rel='noopener'>0xf9A76fF9AAcA29deA56B57c21de0C0E31f36C4Cd</a></td><td class='num'>1319295.365285855</td><td class='num'>7.2860%</td><td>较 2026-12-05 14:00 快照 4660.175523932 RM</td></tr><tr><td class='num'>6</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xB2a6a2f339d6bEA5B61f52471b171FAf64582b79' target='_blank' rel='noopener'>0xB2a6a2f339d6bEA5B61f52471b171FAf64582b79</a></td><td class='num'>312093.213671405</td><td class='num'>1.7236%</td><td>较 2026-12-05 14:00 快照无变化</td></tr><tr><td class='num'>7</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x99F715628b35E5b4FECEB26420543e3E704ad98b' target='_blank' rel='noopener'>0x99F715628b35E5b4FECEB26420543e3E704ad98b</a></td><td class='num'>235485.301177456</td><td class='num'>1.3005%</td><td>较 2026-12-05 14:00 快照 -3236.269372574 RM</td></tr><tr><td class='num'>8</td><td>普通地址</td><td class='mono'><a href='https://browser.anubispace.org/address/0x0c52A0ac4c59b5144DB1E92755137138995d53Fd' target='_blank' rel='noopener'>0x0c52A0ac4c59b5144DB1E92755137138995d53Fd</a></td><td class='num'>208758.171763402</td><td class='num'>1.1529%</td><td>较 2026-12-05 14:00 快照无变化</td></tr><tr><td class='num'>9</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xD17a46FfCC08E430874a059626e15fe4D02e15bb' target='_blank' rel='noopener'>0xD17a46FfCC08E430874a059626e15fe4D02e15bb</a></td><td class='num'>113748.146603582</td><td class='num'>0.6282%</td><td>较 2026-12-05 14:00 快照 375.623278372 RM</td></tr><tr><td class='num'>10</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x726CD25cd37fCD2D0dcf9Fa56059CCb542f80197' target='_blank' rel='noopener'>0x726CD25cd37fCD2D0dcf9Fa56059CCb542f80197</a></td><td class='num'>79411.794997484</td><td class='num'>0.4386%</td><td>较 2026-12-05 14:00 快照 -851.813933132 RM</td></tr><tr><td class='num'>11</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0xabFe1C8b66D64Bc96645b5811aD1d2636b4473E7' target='_blank' rel='noopener'>0xabFe1C8b66D64Bc96645b5811aD1d2636b4473E7</a></td><td class='num'>11261.912456873</td><td class='num'>0.0622%</td><td>较 2026-12-05 14:00 快照 -3.895038808 RM</td></tr><tr><td class='num'>12</td><td>普通地址</td><td class='mono'><a href='https://browser.anubispace.org/address/0x497fAa62aa7fe797BF7bcCa54dc364e1105EA679' target='_blank' rel='noopener'>0x497fAa62aa7fe797BF7bcCa54dc364e1105EA679</a></td><td class='num'>8320</td><td class='num'>0.0459%</td><td>较 2026-12-05 14:00 快照无变化</td></tr><tr><td class='num'>13</td><td>普通地址</td><td class='mono'><a href='https://browser.anubispace.org/address/0x63e3d7A08A6B50f7c3A072807cE645ea6F04b268' target='_blank' rel='noopener'>0x63e3d7A08A6B50f7c3A072807cE645ea6F04b268</a></td><td class='num'>6920</td><td class='num'>0.0382%</td><td>累计持仓变化未获取到</td></tr><tr><td class='num'>14</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x84BAfF07E17E8d8563585beE533A92a193E1AfC5' target='_blank' rel='noopener'>0x84BAfF07E17E8d8563585beE533A92a193E1AfC5</a></td><td class='num'>6496.684705361</td><td class='num'>0.0359%</td><td>较 2026-12-05 14:00 快照 -208.850181498 RM</td></tr><tr><td class='num'>15</td><td>合约</td><td class='mono'><a href='https://browser.anubispace.org/address/0x41Cf51d62fe08D1Df227c6E5a741025c46906fd7' target='_blank' rel='noopener'>0x41Cf51d62fe08D1Df227c6E5a741025c46906fd7</a></td><td class='num'>6025.161522216</td><td class='num'>0.0333%</td><td>较 2026-12-05 14:00 快照无变化</td></tr>
         </tbody>
       </table>
       </div>
-      <div class="note">完整前五十见数据文件 data.json。观察时间 2026-12-05 14:24:00 上海时间。</div>
+      <div class="note">完整前五十见数据文件 data.json。观察时间 2026-12-05 21:54:24 上海时间。</div>
     </section>
   </main>
   <footer>
